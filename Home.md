@@ -4,4 +4,4 @@
 ### cd /apps/html
 ### git clone https://github.com/cituao/complementaria complementaria
 
-
+## 2. Crear una base de datos 
