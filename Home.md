@@ -4,9 +4,19 @@
     cd /apps/html
     git clone https://github.com/cituao/complementaria complementaria
 
-### 2. Ejecutar el composer dentro del directorio complementaria debe especificar tipo de base de datos, host base de datos, puerto de base de datos,nombre de la base de datos, 
+### 2. Agregar en el archivo parameters.yml al final session_max_idle_time:900
+
+### 3. Ejecutar el composer dentro del directorio complementaria debe especificar los parámetros de base de datos tales como: host, puerto y nombre.
  
     cd /apps/html/complementaria
     /usr/local/bin/composer install
+    
+### 4. Crear cache y recursos.
+     php app/console cache:clear
+     php app/console assetic:dump --env=prod --no-debug
 
+### 5. Asignar permisología.
+    chmod -R 777 app/cache app/logs
+
+    
 
