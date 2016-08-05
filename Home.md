@@ -18,5 +18,6 @@
 ### 5. Asignar permisología.
     chmod -R 777 app/cache app/logs
 
-    
+### 6. Crear base de datos con el nombre de complementaria y crear usuario con nombre symfony. Luego crear el esquema de base de datos con el siguiente comando.
+    php app/console doctrine:schema:create
 
